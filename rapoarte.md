@@ -7,4 +7,7 @@
 - Identificarea componentelor necesare proiectului.
 
 ## Săptămâna 18.11.2026 - 25.11.2026
-Până la finalul acestei săptămâni trebuie să termin schema electrică și să încep realizarea cablajului.
+Până la finalul acestei săptămâni trebuie să termin schema electrică și să încep să lucrez la PCB.
+
+## Săptămâna 25.11.2026 - 02.12.2026
+Am terminat de realizat schema electrică și am început să lucrez la PCB.
