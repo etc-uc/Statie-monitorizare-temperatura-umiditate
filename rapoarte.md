@@ -13,4 +13,4 @@ Până la finalul acestei săptămâni trebuie să termin schema electrică și 
 Am terminat de realizat schema electrică, fără erori ERC și am început să lucrez la PCB.
 
 ## Săptămîâna 02.12.2026 - 09.12.2026
-Am realizat și conexiunile componentelor în PCB Editor, fără erori DRC, a generat fișierele BOM, CPL și Gerber și mă pregătesc să dau comanda.
+Am realizat și conexiunile componentelor în PCB Editor, fără erori DRC, am generat fișierele BOM, CPL și Gerber și mă pregătesc să dau comanda.
