@@ -6,6 +6,9 @@
 - Alegerea microcontrolerului STM32F103C8T6.
 - Identificarea componentelor necesare proiectului.
 
+## Săptămâna 07.10.2026 - 14.10.2026
+În această săptămână am stabilit tema proiectului și nu am reușit să mă grupez cu nimeni, așa că îl voi face singur.
+
 ## Săptămâna 18.11.2026 - 25.11.2026
 Până la finalul acestei săptămâni trebuie să termin schema electrică și să încep să lucrez la PCB.
 
